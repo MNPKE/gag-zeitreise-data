@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-10-28T21:30:56.230713+00:00",
-    "count": 593,
+    "generated_at": "2026-11-09T10:24:21.742841+00:00",
+    "count": 594,
     "edited": 11,
     "source": "https://geschichten-aus-der-geschichte.podigee.io/feed/mp3"
   },
@@ -7558,6 +7558,41 @@
           "continent": "Europa",
           "lat": 51.34,
           "lon": 12.37
+        }
+      ]
+    },
+    {
+      "id": "GAG580",
+      "number": 580,
+      "type": "regular",
+      "title": "GAG580: Die Schlacht bei Culloden",
+      "published": "2026-11-04",
+      "permalink": "https://gadg.fm/580",
+      "year_from": 1745,
+      "year_to": 1746,
+      "era_label": "18. Jh.",
+      "place": "Schottland",
+      "continent": "Europa",
+      "lat": 57.5,
+      "lon": -4.1,
+      "summary": "Die Folge behandelt den jakobitenischen Aufstand von 1745 unter Charles Edward Stuart, die Schlacht bei Culloden 1746 und deren Folgen sowie die spätere kulturelle Verarbeitung dieser Ereignisse.",
+      "confidence": 0.98,
+      "image": "https://images.podigee-cdn.net/0x,szSSSNMIbU3xqff1lTPPm8jmT2Pl_QIEvy50qo4_TYbc=/https://main.podigee-cdn.net/uploads/u32411/95193740-f4be-4712-b613-17bf5a81e8ac.jpg",
+      "audio": "https://audio.podigee-cdn.net/2630465-m-23051223248538aa956ac2eb9c4196fa.mp3?source=feed",
+      "related": [
+        "GAG106",
+        "GAG378",
+        "GAG566"
+      ],
+      "points": [
+        {
+          "year_from": 1745,
+          "year_to": 1746,
+          "era_label": "18. Jh.",
+          "place": "Schottland",
+          "continent": "Europa",
+          "lat": 57.5,
+          "lon": -4.1
         }
       ]
     },
