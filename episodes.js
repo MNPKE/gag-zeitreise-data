@@ -1,7 +1,7 @@
 window.__DATA__ = {
   "meta": {
-    "generated_at": "2026-11-09T10:24:21.742841+00:00",
-    "count": 594,
+    "generated_at": "2026-11-19T09:07:27.459155+00:00",
+    "count": 596,
     "edited": 11,
     "source": "https://geschichten-aus-der-geschichte.podigee.io/feed/mp3"
   },
@@ -17150,6 +17150,39 @@ window.__DATA__ = {
       ]
     },
     {
+      "id": "GAG582",
+      "number": 582,
+      "type": "regular",
+      "title": "GAG582: Scrabble",
+      "published": "2026-11-18",
+      "permalink": "https://gadg.fm/582",
+      "year_from": 1933,
+      "year_to": 1953,
+      "era_label": "1930er–1950er Jahre",
+      "place": "USA",
+      "continent": "Nordamerika",
+      "lat": 38.0,
+      "lon": -97.0,
+      "summary": "In den 1930er Jahren erfindet der arbeitslose Architekt Alfred Butts während der Weltwirtschaftskrise das Wortspiel, das als Scrabble weltberühmt werden sollte.",
+      "confidence": 0.95,
+      "image": "https://images.podigee-cdn.net/0x,s1HTYcc6vvXstjBEMsZ-40ymMm03NM4npaMeiEC2EOLA=/https://main.podigee-cdn.net/uploads/u32411/088e8c5d-98e9-4cb7-9e32-5c6dc0c7d5ac.jpg",
+      "audio": "https://audio.podigee-cdn.net/2647430-m-6f2ea91c2b799ba45113862e3dbcd747.mp3?source=feed",
+      "related": [
+        "GAG236"
+      ],
+      "points": [
+        {
+          "year_from": 1933,
+          "year_to": 1953,
+          "era_label": "1930er–1950er Jahre",
+          "place": "USA",
+          "continent": "Nordamerika",
+          "lat": 38.0,
+          "lon": -97.0
+        }
+      ]
+    },
+    {
       "id": "GAG114",
       "number": 114,
       "type": "regular",
@@ -17466,6 +17499,41 @@ window.__DATA__ = {
           "continent": "Europa",
           "lat": 48.2083,
           "lon": 16.3731
+        }
+      ]
+    },
+    {
+      "id": "GAG581",
+      "number": 581,
+      "type": "regular",
+      "title": "GAG581: Mutterkornfelder und das Fleisch der Götter",
+      "published": "2026-11-11",
+      "permalink": "https://gadg.fm/581",
+      "year_from": 1938,
+      "year_to": 1960,
+      "era_label": "20. Jh.",
+      "place": "Schweiz / USA",
+      "continent": "Global",
+      "lat": 47.0,
+      "lon": 8.0,
+      "summary": "Die Folge beleuchtet die Entdeckung von LSD durch Albert Hofmann 1938/43, die Geschichte des Mutterkorns und das CIA-Interesse an psychoaktiven Substanzen im Rahmen von MKUltra.",
+      "confidence": 0.85,
+      "image": "https://images.podigee-cdn.net/0x,s7oWim4W6UBbZSyjlZGZSj4gZ5HOzNav4aWKwR74ovZ4=/https://main.podigee-cdn.net/uploads/u32412/c8260d43-99f8-4d3f-ab8e-bcec6067b39b.jpg",
+      "audio": "https://audio.podigee-cdn.net/2641413-m-39280506d565e1b045535db691df7b85.mp3?source=feed",
+      "related": [
+        "GAG88",
+        "GAG420",
+        "GAG444"
+      ],
+      "points": [
+        {
+          "year_from": 1938,
+          "year_to": 1960,
+          "era_label": "20. Jh.",
+          "place": "Schweiz / USA",
+          "continent": "Global",
+          "lat": 47.0,
+          "lon": 8.0
         }
       ]
     },
