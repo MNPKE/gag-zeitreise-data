@@ -1,7 +1,7 @@
 window.__DATA__ = {
   "meta": {
-    "generated_at": "2026-11-19T09:07:27.459155+00:00",
-    "count": 596,
+    "generated_at": "2026-12-06T22:37:26.953528+00:00",
+    "count": 598,
     "edited": 11,
     "source": "https://geschichten-aus-der-geschichte.podigee.io/feed/mp3"
   },
@@ -3964,6 +3964,42 @@ window.__DATA__ = {
           "continent": "Europa",
           "lat": 48.5,
           "lon": 11.5
+        }
+      ]
+    },
+    {
+      "id": "GAG584",
+      "number": 584,
+      "type": "regular",
+      "title": "GAG584: Wunderbücher",
+      "published": "2026-12-02",
+      "permalink": "https://gadg.fm/584",
+      "year_from": 1400,
+      "year_to": 1520,
+      "era_label": "Spätmittelalter / frühes 16. Jh.",
+      "place": "Altötting / Bayern",
+      "continent": "Europa",
+      "lat": 48.2,
+      "lon": 12.7,
+      "summary": "Die Folge beleuchtet spätmittelalterliche Wunder- bzw. Mirakelbücher, insbesondere das Altöttinger Wunderbuch von 1497, als Quelle über den Alltag einfacher Menschen und das medizinische Wissen der Zeit.",
+      "confidence": 0.85,
+      "image": "https://images.podigee-cdn.net/0x,si35r7RrKvP_H2fBTaaLJz1MQwu-Y5rwTvOIgY0Xe1Yk=/https://main.podigee-cdn.net/uploads/u32411/5a413104-6ff4-4420-9272-bcaba000282a.jpg",
+      "audio": "https://audio.podigee-cdn.net/2659033-m-dd071147a30a77531ea5a75e54d66281.mp3?source=feed",
+      "related": [
+        "GAG83",
+        "GAG377",
+        "GAG413",
+        "GAG458"
+      ],
+      "points": [
+        {
+          "year_from": 1400,
+          "year_to": 1520,
+          "era_label": "Spätmittelalter / frühes 16. Jh.",
+          "place": "Altötting / Bayern",
+          "continent": "Europa",
+          "lat": 48.2,
+          "lon": 12.7
         }
       ]
     },
@@ -10867,6 +10903,42 @@ window.__DATA__ = {
       ]
     },
     {
+      "id": "GAG583",
+      "number": 583,
+      "type": "regular",
+      "title": "GAG583: Eine explosive Folge",
+      "published": "2026-11-25",
+      "permalink": "https://gadg.fm/583",
+      "year_from": 1842,
+      "year_to": 1867,
+      "era_label": "19. Jh.",
+      "place": "Schweden / Russland / Deutschland",
+      "continent": "Europa",
+      "lat": 59.3,
+      "lon": 18.1,
+      "summary": "Die Folge beleuchtet die Geschichte der Nobel-Familie und die finanziellen Rückschläge, Unfälle und Schicksalsschläge, die Alfred Nobels Erfindung des Dynamits (Patent 1867) vorausgingen.",
+      "confidence": 0.85,
+      "image": "https://images.podigee-cdn.net/0x,slczkXxy4_CHHY4gYBr7DJ5IednqYmHok2xCKo4nDu6k=/https://main.podigee-cdn.net/uploads/u32412/01e188ed-c187-41de-afac-6c348aa30c18.jpg",
+      "audio": "https://audio.podigee-cdn.net/2653630-m-e4ca66004fb5807a8e464308ec26e2e9.mp3?source=feed",
+      "related": [
+        "GAG104",
+        "GAG290",
+        "GAG570",
+        "GAG576"
+      ],
+      "points": [
+        {
+          "year_from": 1842,
+          "year_to": 1867,
+          "era_label": "19. Jh.",
+          "place": "Schweden / Russland / Deutschland",
+          "continent": "Europa",
+          "lat": 59.3,
+          "lon": 18.1
+        }
+      ]
+    },
+    {
       "id": "GAG423",
       "number": 423,
       "type": "regular",
@@ -17161,9 +17233,9 @@ window.__DATA__ = {
       "era_label": "1930er–1950er Jahre",
       "place": "USA",
       "continent": "Nordamerika",
-      "lat": 38.0,
-      "lon": -97.0,
-      "summary": "In den 1930er Jahren erfindet der arbeitslose Architekt Alfred Butts während der Weltwirtschaftskrise das Wortspiel, das als Scrabble weltberühmt werden sollte.",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "summary": "Der arbeitslose Architekt Alfred Butts entwickelt in der Weltwirtschaftskrise der 1930er Jahre das Brettspiel, das als Scrabble weltberühmt werden sollte.",
       "confidence": 0.95,
       "image": "https://images.podigee-cdn.net/0x,s1HTYcc6vvXstjBEMsZ-40ymMm03NM4npaMeiEC2EOLA=/https://main.podigee-cdn.net/uploads/u32411/088e8c5d-98e9-4cb7-9e32-5c6dc0c7d5ac.jpg",
       "audio": "https://audio.podigee-cdn.net/2647430-m-6f2ea91c2b799ba45113862e3dbcd747.mp3?source=feed",
@@ -17177,8 +17249,8 @@ window.__DATA__ = {
           "era_label": "1930er–1950er Jahre",
           "place": "USA",
           "continent": "Nordamerika",
-          "lat": 38.0,
-          "lon": -97.0
+          "lat": 40.7128,
+          "lon": -74.006
         }
       ]
     },
@@ -17516,7 +17588,7 @@ window.__DATA__ = {
       "continent": "Global",
       "lat": 47.0,
       "lon": 8.0,
-      "summary": "Die Folge beleuchtet die Entdeckung von LSD durch Albert Hofmann 1938/43, die Geschichte des Mutterkorns und das CIA-Interesse an psychoaktiven Substanzen im Rahmen von MKUltra.",
+      "summary": "Die Folge beleuchtet Albert Hofmanns Entdeckung von LSD 1938, die Geschichte des Mutterkorns und wie der CIA psychoaktive Substanzen im Rahmen von Geheimprogrammen wie MKUltra einsetzte.",
       "confidence": 0.85,
       "image": "https://images.podigee-cdn.net/0x,s7oWim4W6UBbZSyjlZGZSj4gZ5HOzNav4aWKwR74ovZ4=/https://main.podigee-cdn.net/uploads/u32412/c8260d43-99f8-4d3f-ab8e-bcec6067b39b.jpg",
       "audio": "https://audio.podigee-cdn.net/2641413-m-39280506d565e1b045535db691df7b85.mp3?source=feed",
